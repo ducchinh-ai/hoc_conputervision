@@ -1,0 +1,6 @@
+{
+  "name": "Học Kiến Trúc ALPR Việt Nam",
+  "description": "Nền tảng học tập và mô phỏng tương tác toàn diện về kiến trúc nhận dạng biển số xe máy Việt Nam 3 giai đoạn: YOLOv8n-pose, Homography & tách dòng thích ứng, CRNN + CTC và phân chia dữ liệu chống rò rỉ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
