@@ -6,7 +6,7 @@ interface PdfReferenceModalProps {
   onClose: () => void;
 }
 
-const PDF_PATH = '/assets/aistudio/Kien_Truc_Mo_Hinh_Nhan_Dang_Bien_So_VN_2a4b4806.pdf';
+const PDF_PATH = `${import.meta.env.BASE_URL}assets/aistudio/Kien_Truc_Mo_Hinh_Nhan_Dang_Bien_So_VN_2a4b4806.pdf`;
 
 export const PdfReferenceModal: React.FC<PdfReferenceModalProps> = ({
   isOpen,
